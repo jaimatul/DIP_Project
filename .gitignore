@@ -1,0 +1,234 @@
+# ==================================================
+# UNIVERSAL PYTHON / ML / DIP PROJECT GITIGNORE
+# ==================================================
+
+# --------------------------------------------------
+# 1. Sensitive files / Secrets
+# --------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.keystore
+*.jks
+
+credentials.json
+service-account*.json
+client_secret*.json
+secrets.json
+secrets.*
+!.secrets.example
+
+# --------------------------------------------------
+# 2. Python virtual environments
+# --------------------------------------------------
+.venv/
+.venev/
+venv/
+venev/
+env/
+ENV/
+virtualenv/
+.conda/
+.uv/
+
+# --------------------------------------------------
+# 3. Python cache / Compiled files
+# --------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+*.pyd
+
+# --------------------------------------------------
+# 4. Python packaging / Build files
+# --------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+wheels/
+share/python-wheels/
+
+# --------------------------------------------------
+# 5. Jupyter Notebook checkpoints
+# --------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --------------------------------------------------
+# 6. Testing / Coverage / Cache
+# --------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# --------------------------------------------------
+# 7. Dataset / Raw data / Generated data
+# --------------------------------------------------
+data/
+dataset/
+datasets/
+raw_data/
+raw-data/
+processed_data/
+processed-data/
+downloads/
+
+# Large scientific data formats
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tfrecord
+
+# --------------------------------------------------
+# 8. Archive / Compressed files
+# --------------------------------------------------
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.zst
+*.iso
+
+# --------------------------------------------------
+# 9. Large media / Endoscopy datasets
+# --------------------------------------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.webm
+*.m4v
+
+# Uncomment these ONLY if all images are datasets
+# and you do NOT want to upload any images.
+# *.jpg
+# *.jpeg
+# *.png
+# *.tif
+# *.tiff
+# *.bmp
+# *.webp
+
+# --------------------------------------------------
+# 10. Generated outputs / Experiment results
+# --------------------------------------------------
+outputs/
+output/
+results/
+runs/
+logs/
+wandb/
+mlruns/
+tensorboard/
+checkpoints/
+models/
+weights/
+frames/
+extracted_frames/
+
+*.log
+
+# --------------------------------------------------
+# 11. IDE / Editor settings
+# --------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+.history/
+
+# --------------------------------------------------
+# 12. macOS / Windows / Linux system files
+# --------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --------------------------------------------------
+# 13. Node.js / Frontend (if used)
+# --------------------------------------------------
+node_modules/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.vercel/
+out/
+coverage/
+
+# --------------------------------------------------
+# 14. Local database files
+# --------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# --------------------------------------------------
+# 15. Temporary / Backup files
+# --------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.lock.tmp
+
+# --------------------------------------------------
+# 16. Personal local configuration
+# --------------------------------------------------
+config.local.*
+settings.local.*
+local_settings.*
+*.local

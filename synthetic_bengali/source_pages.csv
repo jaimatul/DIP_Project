@@ -1,0 +1,31 @@
+﻿source_id,split,title,clean_path,gt_path,transcript_path,width,height,font_size,margin
+bn_001,dev,গ্রন্থাগারের নতুন উদ্যোগ,synthetic_bengali/clean/bn_001.png,synthetic_bengali/gt/bn_001.png,synthetic_bengali/transcripts/bn_001.txt,1000,680,36,88
+bn_002,dev,শিক্ষা সফরের বিজ্ঞপ্তি,synthetic_bengali/clean/bn_002.png,synthetic_bengali/gt/bn_002.png,synthetic_bengali/transcripts/bn_002.txt,1000,700,40,76
+bn_003,dev,নদী ও জনজীবন,synthetic_bengali/clean/bn_003.png,synthetic_bengali/gt/bn_003.png,synthetic_bengali/transcripts/bn_003.txt,1000,724,40,88
+bn_004,dev,সাংস্কৃতিক অনুষ্ঠানের বিবরণ,synthetic_bengali/clean/bn_004.png,synthetic_bengali/gt/bn_004.png,synthetic_bengali/transcripts/bn_004.txt,1000,700,40,76
+bn_005,test,বৃষ্টির দিনের স্মৃতি,synthetic_bengali/clean/bn_005.png,synthetic_bengali/gt/bn_005.png,synthetic_bengali/transcripts/bn_005.txt,1000,680,40,64
+bn_006,test,কৃষকের সাপ্তাহিক হিসাব,synthetic_bengali/clean/bn_006.png,synthetic_bengali/gt/bn_006.png,synthetic_bengali/transcripts/bn_006.txt,1000,680,34,76
+bn_007,dev,পাঠাগার সভার কার্যবিবরণী,synthetic_bengali/clean/bn_007.png,synthetic_bengali/gt/bn_007.png,synthetic_bengali/transcripts/bn_007.txt,1000,788,40,88
+bn_008,test,কুমোরপাড়ার শিল্পকর্ম,synthetic_bengali/clean/bn_008.png,synthetic_bengali/gt/bn_008.png,synthetic_bengali/transcripts/bn_008.txt,1000,680,36,88
+bn_009,test,বিজ্ঞান ক্লাবের পরিকল্পনা,synthetic_bengali/clean/bn_009.png,synthetic_bengali/gt/bn_009.png,synthetic_bengali/transcripts/bn_009.txt,1000,680,38,76
+bn_010,dev,একটি পুরোনো চিঠি,synthetic_bengali/clean/bn_010.png,synthetic_bengali/gt/bn_010.png,synthetic_bengali/transcripts/bn_010.txt,1000,680,36,88
+bn_011,test,বাজারের দিনের সংবাদ,synthetic_bengali/clean/bn_011.png,synthetic_bengali/gt/bn_011.png,synthetic_bengali/transcripts/bn_011.txt,1000,693,38,88
+bn_012,dev,পরিবেশ সংরক্ষণ কর্মসূচি,synthetic_bengali/clean/bn_012.png,synthetic_bengali/gt/bn_012.png,synthetic_bengali/transcripts/bn_012.txt,1000,680,36,76
+bn_013,dev,ছোট্ট রেলস্টেশন,synthetic_bengali/clean/bn_013.png,synthetic_bengali/gt/bn_013.png,synthetic_bengali/transcripts/bn_013.txt,1000,680,36,88
+bn_014,dev,শীতের সকালের বর্ণনা,synthetic_bengali/clean/bn_014.png,synthetic_bengali/gt/bn_014.png,synthetic_bengali/transcripts/bn_014.txt,1000,680,40,76
+bn_015,test,কর্মশালার নিবন্ধন নির্দেশনা,synthetic_bengali/clean/bn_015.png,synthetic_bengali/gt/bn_015.png,synthetic_bengali/transcripts/bn_015.txt,1000,680,36,76
+bn_016,dev,পাহাড়ি পথের অভিজ্ঞতা,synthetic_bengali/clean/bn_016.png,synthetic_bengali/gt/bn_016.png,synthetic_bengali/transcripts/bn_016.txt,1000,680,34,88
+bn_017,dev,পত্রিকার সম্পাদকীয়,synthetic_bengali/clean/bn_017.png,synthetic_bengali/gt/bn_017.png,synthetic_bengali/transcripts/bn_017.txt,1000,680,34,88
+bn_018,dev,বইমেলার দর্শনার্থী,synthetic_bengali/clean/bn_018.png,synthetic_bengali/gt/bn_018.png,synthetic_bengali/transcripts/bn_018.txt,1000,693,38,88
+bn_019,dev,হস্তশিল্প প্রদর্শনী,synthetic_bengali/clean/bn_019.png,synthetic_bengali/gt/bn_019.png,synthetic_bengali/transcripts/bn_019.txt,1000,680,34,76
+bn_020,test,পরীক্ষাগারের নিয়মাবলি,synthetic_bengali/clean/bn_020.png,synthetic_bengali/gt/bn_020.png,synthetic_bengali/transcripts/bn_020.txt,1000,700,40,76
+bn_021,dev,দৈনিক উপস্থিতির নোটিশ,synthetic_bengali/clean/bn_021.png,synthetic_bengali/gt/bn_021.png,synthetic_bengali/transcripts/bn_021.txt,1000,680,34,88
+bn_022,dev,দূর গ্রামের ডাকঘর,synthetic_bengali/clean/bn_022.png,synthetic_bengali/gt/bn_022.png,synthetic_bengali/transcripts/bn_022.txt,1000,680,36,76
+bn_023,test,বৃক্ষরোপণ দিবস,synthetic_bengali/clean/bn_023.png,synthetic_bengali/gt/bn_023.png,synthetic_bengali/transcripts/bn_023.txt,1000,680,36,76
+bn_024,dev,সমুদ্রতীরের সন্ধ্যা,synthetic_bengali/clean/bn_024.png,synthetic_bengali/gt/bn_024.png,synthetic_bengali/transcripts/bn_024.txt,1000,680,34,64
+bn_025,dev,ক্রীড়া প্রতিযোগিতার সংবাদ,synthetic_bengali/clean/bn_025.png,synthetic_bengali/gt/bn_025.png,synthetic_bengali/transcripts/bn_025.txt,1000,680,40,64
+bn_026,dev,পুকুরের জীববৈচিত্র্য,synthetic_bengali/clean/bn_026.png,synthetic_bengali/gt/bn_026.png,synthetic_bengali/transcripts/bn_026.txt,1000,680,38,76
+bn_027,dev,ঐতিহ্যবাহী স্থাপনার বিবরণ,synthetic_bengali/clean/bn_027.png,synthetic_bengali/gt/bn_027.png,synthetic_bengali/transcripts/bn_027.txt,1000,700,40,76
+bn_028,test,পরিবারের মাসিক পরিকল্পনা,synthetic_bengali/clean/bn_028.png,synthetic_bengali/gt/bn_028.png,synthetic_bengali/transcripts/bn_028.txt,1000,680,38,64
+bn_029,dev,বার্ষিক পাঠচক্রের আমন্ত্রণ,synthetic_bengali/clean/bn_029.png,synthetic_bengali/gt/bn_029.png,synthetic_bengali/transcripts/bn_029.txt,1000,680,36,64
+bn_030,test,নকশা ও পরিমাপের প্রতিবেদন,synthetic_bengali/clean/bn_030.png,synthetic_bengali/gt/bn_030.png,synthetic_bengali/transcripts/bn_030.txt,1000,680,34,88

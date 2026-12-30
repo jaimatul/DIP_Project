@@ -1,0 +1,110 @@
+{
+  "dibco": {
+    "pairs": 60,
+    "dev": 30,
+    "test": 30,
+    "year_counts": {
+      "2016": 10,
+      "2017": 20,
+      "2018": 10,
+      "2019": 20
+    },
+    "polarity_review_warnings": 0,
+    "archive_sha256": [
+      {
+        "group": "2016",
+        "role": "images",
+        "archive": "dibco/DIBCO2016_dataset-original.zip",
+        "archive_bytes": 8985981,
+        "sha256": "32d431e7754ab733b3680434891b9dedb4f933609bf42e0e0ddc93baf7b89f85"
+      },
+      {
+        "group": "2016",
+        "role": "gt",
+        "archive": "dibco/DIBCO2016_dataset-GT.zip",
+        "archive_bytes": 240396,
+        "sha256": "b1316c7714ddca384aed4a8634120a3279fe09340b1a2b46e2aa234c484c6763"
+      },
+      {
+        "group": "2017",
+        "role": "images",
+        "archive": "dibco/DIBCO2017_Dataset.7z",
+        "archive_bytes": 43868529,
+        "sha256": "eb0e76a590514fa5f4b46b9b7a70320b55d8232793da16372b8e9f4c4e960729"
+      },
+      {
+        "group": "2017",
+        "role": "gt",
+        "archive": "dibco/DIBCO2017_GT.7z",
+        "archive_bytes": 892437,
+        "sha256": "6b8fc6eadd6190e7185a0da56c9181ac35b64723a2ad4d6de709a391d6ebdf45"
+      },
+      {
+        "group": "2018",
+        "role": "images",
+        "archive": "dibco/dibco2018_Dataset.zip",
+        "archive_bytes": 22311122,
+        "sha256": "5a4eba97a2ffc3e7ef9bb231b9d40937a3275ebd01106d477a16fc719ca21e33"
+      },
+      {
+        "group": "2018",
+        "role": "gt",
+        "archive": "dibco/dibco2018-GT.zip",
+        "archive_bytes": 3102047,
+        "sha256": "ed8d50e77ce4e08c690aa15cad2070172d67d4aa5a7a5f036edd8b47dca4d5f4"
+      },
+      {
+        "group": "2019/trackA",
+        "role": "images",
+        "archive": "dibco/dibco2019_dataset_trackA.zip",
+        "archive_bytes": 5468256,
+        "sha256": "d2a9df56259a8337b43d6877d5fad2770bfa7791c25ff616add12274b64dd762"
+      },
+      {
+        "group": "2019/trackA",
+        "role": "gt",
+        "archive": "dibco/dibco2019_gt_trackA.zip",
+        "archive_bytes": 99778,
+        "sha256": "35fb4f89ffb85e0dc1d782b8c398c80893077cd23d9a6834799dd809b4f4472e"
+      },
+      {
+        "group": "2019/trackB",
+        "role": "images",
+        "archive": "dibco/dibco2019_dataset_trackB.zip",
+        "archive_bytes": 58563618,
+        "sha256": "9ddbd65cf7ecf61bd6ae312df1ad5e542b7124d7fed9ad2d72f36a0799049902"
+      },
+      {
+        "group": "2019/trackB",
+        "role": "gt",
+        "archive": "dibco/dibco2019_GT_trackB.zip",
+        "archive_bytes": 851685,
+        "sha256": "ec8f73deac6eb89db1af6707478126d29e2f42fdc317d82c2c753843f3fad7af"
+      }
+    ]
+  },
+  "synthetic_bengali": {
+    "source_pages": 30,
+    "images": 90,
+    "dev": 60,
+    "test": 30,
+    "clean_dev_cer": 0.00907861659527023,
+    "clean_dev_wer": 0.02610906847143137,
+    "clean_ocr_needs_review": false
+  },
+  "combined": {
+    "images": 150,
+    "dev": 90,
+    "test": 60
+  },
+  "split_protocol": "chronological DIBCO years and whole-source synthetic split",
+  "gt_polarity": "0 = ink; 255 = background",
+  "dataset_terms_status": "Public official download sources verified; verify original usage/redistribution terms before publishing.",
+  "sources": [
+    "https://vc.ee.duth.gr/h-dibco2016/benchmark/",
+    "https://vc.ee.duth.gr/dibco2017/benchmark/",
+    "https://vc.ee.duth.gr/h-dibco2018/benchmark/",
+    "https://vc.ee.duth.gr/dibco2019/benchmark/"
+  ],
+  "notes": "No exact DIBCO cross-split duplicates; near-duplicates not ruled out. Synthetic printed pages are not real historical Bengali data."
+}

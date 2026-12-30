@@ -1,0 +1,91 @@
+{
+  "dataset": "Synthetic Bengali printed documents (not real historical pages)",
+  "seed": 2026,
+  "sources": 30,
+  "degraded_images": 90,
+  "page_width": 1000,
+  "dev_sources": [
+    "bn_001",
+    "bn_002",
+    "bn_003",
+    "bn_004",
+    "bn_007",
+    "bn_010",
+    "bn_012",
+    "bn_013",
+    "bn_014",
+    "bn_016",
+    "bn_017",
+    "bn_018",
+    "bn_019",
+    "bn_021",
+    "bn_022",
+    "bn_024",
+    "bn_025",
+    "bn_026",
+    "bn_027",
+    "bn_029"
+  ],
+  "test_sources": [
+    "bn_005",
+    "bn_006",
+    "bn_008",
+    "bn_009",
+    "bn_011",
+    "bn_015",
+    "bn_020",
+    "bn_023",
+    "bn_028",
+    "bn_030"
+  ],
+  "degradations": [
+    "shadow",
+    "fading",
+    "noise_stain"
+  ],
+  "severity_parameters": {
+    "mild": {
+      "shadow": 0.3,
+      "fade": 0.35,
+      "sigma": 5.0,
+      "stain": 22.0,
+      "impulse": 0.0015
+    },
+    "medium": {
+      "shadow": 0.5,
+      "fade": 0.55,
+      "sigma": 12.0,
+      "stain": 45.0,
+      "impulse": 0.0035
+    },
+    "severe": {
+      "shadow": 0.72,
+      "fade": 0.76,
+      "sigma": 22.0,
+      "stain": 78.0,
+      "impulse": 0.007
+    }
+  },
+  "font_path": "assets/fonts/NotoSansBengali.ttf",
+  "font_sha256": "dcd42978094e584a849c84a51450eeac40c8826057d566ea6d4b9627a403a05a",
+  "font_download_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbengali/NotoSansBengali%5Bwdth%2Cwght%5D.ttf",
+  "numpy_version": "2.5.5",
+  "pillow_version": "13.0.0",
+  "ocr_validation_performed": true,
+  "clean_dev_ocr": {
+    "mean_cer": 0.00907861659527023,
+    "mean_wer": 0.02610906847143137
+  },
+  "ocr_version": "tesseract 5.5.5",
+  "ocr_lang": "ben",
+  "ocr_psm": 6,
+  "ocr_oem": 1,
+  "ocr_executable": "/opt/homebrew/bin/tesseract",
+  "ocr_model_source": "installed system/Homebrew tessdata",
+  "ocr_model_path": "/opt/homebrew/share/tessdata/ben.traineddata",
+  "ocr_model_sha256": "1cd0129288d1f74f6661c35e638e487bd146a66bb732ecd9e011e48dcb0df623",
+  "clean_ocr_needs_review": false,
+  "reference_normalization": "NFC + collapse whitespace; CER uses Unicode code points; WER uses whitespace words",
+  "gt_encoding": "uint8 0=ink, 255=background, clean raster threshold 128",
+  "limitations": "Printed text; simulated degradations; no real Bengali historical-document accuracy claim."
+}
